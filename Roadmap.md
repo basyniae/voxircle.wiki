@@ -10,6 +10,7 @@ This is a list of features that may be added to _voxircle_ in the future.
   - Multi-point squircles
 - Metrics
   - Build sequence & symmetry detection
+  - Colour grouping of connected boundary pieces (for easier building)
 - UI
   - Circular sliders for angles
 - Structural
