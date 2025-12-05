@@ -13,6 +13,7 @@ This is a list of features that may be added to _voxircle_ in the future.
   - Program-wide treatment of thick and thin boundary, i.e., considering diagonals neighbors or not
 - UI
   - Circular sliders for angles
+  - Highlight block under the cursor
 - Structural
   - Easier user-provided algorithms by making algorithm a trait
   - Sliders for variables used in user-provided code
